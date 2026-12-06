@@ -1,5 +1,9 @@
 # Hailuo for Dify
 
+> **Retired standalone Dify plugin.** Standalone Dify development and new submissions have ended. Existing installations can continue using the original plugin. The last author package is [v0.0.4](https://github.com/AceDataCloud/HailuoDify/releases/tag/v0.0.4) and remains available for workspaces that allow local installation. For Hailuo, the maintained Marketplace entry is Ace Media and Tools. Start with the matching Hailuo tool. Install [Ace Media and Tools](https://marketplace.dify.ai/plugin/acedatacloud/ace_media), then reconnect the tool and credentials in a test copy before switching an existing workflow.
+>
+> **独立 Dify 插件已退役。** 原有安装可以继续使用，[最后的作者包](https://github.com/AceDataCloud/HailuoDify/releases/tag/v0.0.4) 仍可下载。Hailuo 用户可在 Ace Media and Tools 中找对应的 Hailuo 工具。 安装 [Ace Media and Tools](https://marketplace.dify.ai/plugin/acedatacloud/ace_media) 后，先在工作流副本重新绑定工具和凭据，再切换原流程。
+
 > **Candidate source — November 8, 2026:** Not published to Dify Marketplace. Merging reviewed source into `main` does not release a usable generation service. Current real Dify primary-generation success, decodable media and reconciled usage remain unverified; the October8 service failures are preserved in [historical evidence](tests/e2e-blocked.json). The November8 tests use mocked transport and do not prove live recovery. No stable tag, formal package or Marketplace submission is authorized by this source merge.
 
 Use the Ace Data Cloud Hailuo APIs in Dify workflows. Maintained by Ace Data Cloud. The plugin is free; API calls require your own authorized account and use the current service pricing.

@@ -2,6 +2,8 @@
 
 # Hailuo Dify 插件
 
+> **独立 Dify 插件已退役。** 原有安装可以继续使用，[最后的作者包](https://github.com/AceDataCloud/HailuoDify/releases/tag/v0.0.4) 仍可下载。Hailuo 用户可在 Ace Media and Tools 中找对应的 Hailuo 工具。 安装 [Ace Media and Tools](https://marketplace.dify.ai/plugin/acedatacloud/ace_media) 后，先在工作流副本重新绑定工具和凭据，再切换原流程。
+
 > **候选源码（2026-11-08）：** 尚未发布到Dify Marketplace。经审查合入`main`仅表示候选源码完成，不表示生成服务已可用或正式发布。当前真实Dify主生成成功、媒体解码和用量核对仍未验证；10月8日服务失败保留在[历史证据](../tests/e2e-blocked.json)。11月8日测试使用mock传输，不证明服务恢复。源码合并不放行稳定tag、正式包或市场投稿。
 
 在 Dify 中使用 Ace Data Cloud 的 Hailuo API。插件免费，API 需要自己的账号和服务权限，并按当前价格扣费。
